@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>유나게임즈 · Yuna Games</title>
+<meta name="description" content="유나게임즈의 게임: 103동 생존기. Yuna Games — Building 103: Zombie Survival.">
+<style>
+:root{color-scheme:light dark;--bg:#fbfaf8;--fg:#1d1f21;--mute:#5f666d;--line:#dedbd5;--acc:#b86a00;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#121416;--fg:#e8e6e2;--mute:#a0a6ac;--line:#2c3035;--acc:#f2a33a;--card:#1a1d20}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+main{max-width:640px;margin:0 auto;padding:56px 22px 40px}
+h1{font-size:28px;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 40px}
+.game{display:flex;gap:18px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.game img{width:84px;height:84px;border-radius:18px;flex:none}
+.game h2{font-size:20px;margin:0 0 2px}
+.game .en{color:var(--mute);font-size:14px;margin:0 0 10px}
+.game p{margin:0 0 14px}
+.links{display:flex;flex-wrap:wrap;gap:10px 16px;font-size:15px}
+a{color:var(--acc)}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:8px 16px;border-radius:8px;font-weight:600}
+@media(prefers-color-scheme:dark){.btn{color:#121416}}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:480px){.game{flex-direction:column}}
+</style>
+</head>
+<body>
+<main>
+  <h1>유나게임즈</h1>
+  <p class="sub">Yuna Games · 혼자 만드는 작은 게임 스튜디오 / A small indie game studio</p>
+
+  <section class="game">
+    <img src="103/icon.png" alt="103동 생존기 아이콘">
+    <div>
+      <h2>103동 생존기: 좀비 생존 시뮬레이션</h2>
+      <p class="en">Building 103: Zombie Survival</p>
+      <p>좀비로 뒤덮인 아파트 단지, 103동에 갇혔다. 층을 되찾고, 바리케이드를 쌓고, 함께 버텨라.<br>
+      <span style="color:var(--mute);font-size:15px">Zombies have overrun the complex. You're trapped in Building 103. Retake the floors, build barricades, hold on.</span></p>
+      <div class="links">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.nmgames.building103">Google Play</a>
+        <a href="103/privacy/">개인정보처리방침 · Privacy Policy</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    문의 · Contact: <a href="mailto:ohno0206@naver.com">ohno0206@naver.com</a>
+  </footer>
+</main>
+</body>
+</html>
